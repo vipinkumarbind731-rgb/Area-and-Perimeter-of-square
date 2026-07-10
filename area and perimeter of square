@@ -1,0 +1,12 @@
+#include <stdio.h>
+#include <conio.h>
+void main()
+{
+  int a,area,perimeter;
+  printf("Enter side of square:");
+  scanf("%d",&a);
+  area=a*a;
+  perimeter=a*a*a*a;
+  printf("Area of square=%d",area);
+  printf("\nPerimeter of square=%d",perimeter);
+  getch();}
